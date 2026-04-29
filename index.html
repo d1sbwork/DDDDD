@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Johan Game</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="games/game-common.css">
+</head>
+<body>
+<div class="container">
+    <h1>Johan Game</h1>
+    <div class="balance">Balance: <span id="bal">100.0</span> TON</div>
+    
+    <div class="nav">
+        <button onclick="loadGame('mines')">Mines</button>
+        <button onclick="loadGame('ball-escape')">Ball Escape</button>
+    </div>
+    
+    <div id="game-container">
+        </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+    // Автозагрузка Mines при старте
+    window.addEventListener('load', function() {
+        loadGame('mines');
+    });
+</script>
+</body>
+</html>
